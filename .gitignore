@@ -1,0 +1,21 @@
+# Dependencies and caches
+node_modules/
+.wrangler/
+.netlify/
+
+# Secrets — keep keys in Netlify / Cloudflare settings, never in the repo
+.env
+.env.*
+
+# Local tool output and backups
+.playwright-mcp/
+.taste-skill/
+.claude/
+backup-*/
+*-backup/
+krynt-preview/
+qa/
+
+# OS files
+.DS_Store
+Thumbs.db

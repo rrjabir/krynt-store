@@ -1,0 +1,15 @@
+{
+  "name": "krynt-website",
+  "private": true,
+  "type": "module",
+  "description": "KRYNT shop website + WhatsApp order bot",
+  "scripts": {
+    "preview": "node serve.cjs",
+    "build-pages": "node tools/build.cjs krynt-site",
+    "test-bot": "node tools/test-bot.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "8.1.0",
+    "framer-motion": "^14.14.0"
+  }
+}

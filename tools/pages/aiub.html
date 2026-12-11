@@ -1,0 +1,197 @@
+    <div class="container">
+      <p class="crumbs" style="padding-top:28px"><a href="/">Home</a> / <a href="/shop">Shop</a> / AIUB VI Edition</p>
+      <div class="pdp" id="pdp" data-product="aiub">
+        <!-- Gallery: swipe / arrows / dots -->
+        <div class="pdp-gallery">
+          <div class="slider" data-slider>
+            <div class="slides" tabindex="0" aria-label="AIUB VI hoodie photos — swipe or use the arrow keys">
+              <figure class="slide slide-paper"><img src="images/aiub-poster.webp" alt="Welcome to AIUB VI — KRYNT Drop 01 poster showing the hoodie's back print" width="1152" height="1440"></figure>
+              <figure class="slide slide-white"><img src="images/aiub-back.webp" alt="Back view: full neon-sunset AIUB campus collage print" width="1080" height="1440" loading="lazy"></figure>
+              <figure class="slide slide-white"><img src="images/aiub-front.webp" alt="Front view: clean white AIUB print on the chest with contrast piping" width="1080" height="1440" loading="lazy"></figure>
+              <figure class="slide slide-dark"><img src="images/aiub-print.webp" alt="Close-up of the back print: American International University Bangladesh over campus photos" width="1181" height="1440" loading="lazy"></figure>
+            </div>
+            <button type="button" class="slider-btn slider-prev" aria-label="Previous photo"><svg aria-hidden="true"><use href="images/icons.svg#i-arrow"/></svg></button>
+            <button type="button" class="slider-btn slider-next" aria-label="Next photo"><svg aria-hidden="true"><use href="images/icons.svg#i-arrow"/></svg></button>
+            <span class="slider-count" aria-hidden="true">1 / 4</span>
+            <div class="slider-dots"></div>
+            <p class="slider-hint">Swipe left or right to see all photos</p>
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="pdp-info">
+          <h1>Welcome to <span class="gold-text">AIUB VI</span></h1>
+          <div class="pdp-price">
+            <span class="price-now gold-text" data-price-of="aiub">৳970</span> <span style="color:var(--dim);font-size:18px;margin-left:8px">Pre-order going on</span>
+          </div>
+          <p class="preorder-status" style="margin:14px 0 0"><span class="dot"></span> Pre-orders are open</p>
+          <p class="pdp-desc">Your campus just became an open world. The dome lit up at sunset, the AIUB façade, the walkways you cross every day — all packed into a neon-sunset collage across the back, styled like a blockbuster game poster. Up front, a clean <strong style="color:var(--text)">AIUB</strong> on the chest. Quiet from the front, loud from behind — built for the main characters of AIUB.</p>
+          <div class="print-tags">
+            <span class="hl">DTF print · front</span><span class="hl">DTF print · back</span><span>Oversized fit</span><span>Contrast piping</span><span>Kangaroo pocket</span>
+          </div>
+          <div class="preorder-note">
+            <svg aria-hidden="true"><use href="images/icons.svg#i-cash"/></svg>
+            <p><strong>Pay <span data-advance>৳300</span> advance to confirm your pre-order.</strong><br>Send it by bKash / Nagad (Send Money) to <strong data-pay-number>01704693161</strong> after you place your pre-order on WhatsApp.</p>
+          </div>
+
+          <div class="opt">
+            <div class="opt-label">Colour <em id="color-name">Black</em></div>
+          </div>
+
+          <div class="opt">
+            <div class="opt-label"><span>Size <em id="size-name"></em></span><button type="button" id="open-size-guide">Size guide</button></div>
+            <div class="sizes" id="sizes"></div>
+            <p id="size-err" role="alert" style="color:var(--danger);font-size:13px;margin:10px 0 0" hidden>Please choose a size.</p>
+          </div>
+
+          <div class="opt">
+            <div class="opt-label">Quantity</div>
+            <div class="qty">
+              <button type="button" id="qty-minus" aria-label="Decrease quantity">−</button>
+              <output id="qty" aria-live="polite">1</output>
+              <button type="button" id="qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <!-- Order form -->
+          <form class="order-box" id="order-form" novalidate>
+            <h2>Place your pre-order</h2>
+            <p>Fill this in and tap the button — WhatsApp opens with your pre-order written for you. Hit send, then pay the <span data-advance>৳300</span> advance to confirm.</p>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-name">Full name</label>
+                <input id="f-name" name="name" autocomplete="name" required>
+                <span class="err">Please enter your name.</span>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone number</label>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required>
+                <span class="err">Enter a valid BD number, e.g. 01712345678.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-address">Full delivery address</label>
+              <textarea id="f-address" name="address" autocomplete="street-address" placeholder="House, road, area, city" required></textarea>
+              <span class="err">Please enter your full address.</span>
+            </div>
+            <div class="field">
+              <label>Delivery area</label>
+              <div class="radio-cards" id="delivery"></div>
+            </div>
+            <div class="field">
+              <label for="f-note">Note (optional)</label>
+              <input id="f-note" name="note" placeholder="Anything we should know?">
+            </div>
+            <div class="summary" aria-live="polite">
+              <div><span>Your pre-order</span><span id="sum-items">Black / – × 1</span></div>
+              <div><span>Delivery area</span><span id="sum-area">Inside Dhaka</span></div>
+              <div class="total"><span>Advance to confirm (bKash/Nagad)</span><span data-advance>৳300</span></div>
+            </div>
+            <button class="btn btn-wa btn-block" type="submit" style="margin-top:20px"><svg aria-hidden="true"><use href="images/icons.svg#i-wa"/></svg> Pre-order on WhatsApp</button>
+            <p class="form-note">Your pre-order is confirmed once we receive the <span data-advance>৳300</span> advance. Nothing is charged online.</p>
+          </form>
+
+          <div class="order-box soldout-box" id="soldout-box" hidden> <h2>AIUB VI is <span id="soldout-name">sold out</span></h2>
+            <p>This drop is sold out right now. Message us to get notified when the next batch lands.</p>
+            <a class="btn btn-gold btn-block" href="/shop">See what's in stock <svg aria-hidden="true"><use href="images/icons.svg#i-arrow"/></svg></a>
+          </div>
+
+          <div class="or-line">or message us directly</div>
+          <div class="alt-order">
+            <a class="btn btn-wa" id="quick-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="images/icons.svg#i-wa"/></svg> <span id="quick-wa-label">WhatsApp</span></a>
+            <a class="btn btn-ghost" data-link="msg" data-copy-open href="#"><svg aria-hidden="true"><use href="images/icons.svg#i-msg"/></svg> Messenger</a>
+            <a class="btn btn-ghost" data-link="igdm" data-copy-open href="#"><svg aria-hidden="true"><use href="images/icons.svg#i-ig"/></svg> Instagram</a>
+          </div>
+
+          <ul class="pdp-perks">
+            <li><svg><use href="images/icons.svg#i-spark"/></svg> DTF printed front &amp; back — sharp, full-colour detail</li>
+            <li><svg><use href="images/icons.svg#i-cash"/></svg> <span data-advance>৳300</span> advance (bKash/Nagad) confirms your pre-order</li>
+            <li><svg><use href="images/icons.svg#i-truck"/></svg> Delivery all over Bangladesh</li>
+            <li><svg><use href="images/icons.svg#i-swap"/></svg> Wrong size? Message us to arrange an exchange</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Size guide -->
+    <dialog id="size-guide" aria-labelledby="sg-title">
+      <div class="dlg-head"><h2 id="sg-title">Size guide</h2><button class="dlg-close" type="button" aria-label="Close">×</button></div>
+      <div class="dlg-body">
+        <table class="sizes-table">
+          <thead><tr><th>Size</th><th>Length (in)</th><th>Chest (in)</th></tr></thead>
+          <tbody>
+            <tr><td>M</td><td>27</td><td>42</td></tr>
+            <tr><td>L</td><td>28</td><td>44</td></tr>
+            <tr><td>XL</td><td>29</td><td>46</td></tr>
+            <tr><td>XXL</td><td>30</td><td>48</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:16px">Relaxed, oversized fit. Measurements are approximate (±0.5 in). Between sizes? Size down for a regular fit, or message us your height &amp; weight and we'll recommend one.</p>
+      </div>
+    </dialog>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "KRYNT AIUB VI Edition Hoodie",
+      "brand": {
+        "@type": "Brand",
+        "name": "KRYNT"
+      },
+      "description": "Black oversized hoodie with contrast piping, a DTF printed AIUB chest logo and a neon-sunset AIUB campus collage on the back. Sizes M, L, XL, XXL. Pre-order with a ৳300 advance.",
+      "image": [
+        "https://www.thekrynt.me/images/aiub-poster.webp",
+        "https://www.thekrynt.me/images/aiub-back.webp",
+        "https://www.thekrynt.me/images/aiub-front.webp"
+      ],
+      "url": "https://www.thekrynt.me/aiub",
+      "sku": "KRYNT-AIUB6",
+      "color": "Black",
+      "size": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "category": "Apparel & Accessories > Clothing > Activewear > Hoodies",
+      "offers": {
+        "@type": "Offer",
+        "price": "970",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/PreOrder",
+        "itemCondition": "https://schema.org/NewCondition",
+        "url": "https://www.thekrynt.me/aiub",
+        "seller": {
+          "@type": "Organization",
+          "name": "KRYNT"
+        }
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.thekrynt.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shop",
+          "item": "https://www.thekrynt.me/shop"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AIUB VI Edition Hoodie",
+          "item": "https://www.thekrynt.me/aiub"
+        }
+      ]
+    }
+    </script>

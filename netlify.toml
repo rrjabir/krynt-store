@@ -1,0 +1,10 @@
+# KRYNT — Netlify settings
+# The website lives in krynt-site/, the WhatsApp bot in netlify/functions/.
+
+[build]
+  publish = "krynt-site"
+  command = ""
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
