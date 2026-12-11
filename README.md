@@ -105,8 +105,6 @@ To run the bot for real you need a Meta WhatsApp Business app; see
   from no framework to loading the 3D scene only on capable devices.
 - Working with webhooks and verifying their signatures, and keeping secrets out of code.
 - Technical SEO and measuring what actually brings orders.
-- Building with an AI pair programmer (Claude): I used it to speed up development, and I reviewed,
-  tested and deployed the result myself.
 
 ---
 
